@@ -1,5 +1,5 @@
 package ex01;
-
+// Java 20번 File. #1.Collection 으로부터 생성
 import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
